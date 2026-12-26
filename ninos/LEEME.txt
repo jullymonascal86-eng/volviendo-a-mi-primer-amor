@@ -1,0 +1,4 @@
+Carpeta de materiales para niños de Jully Monascal.
+Sube aquí únicamente PDF que quieras publicar. Usa un título descriptivo como nombre del archivo.
+Después de guardar los cambios en la rama main, GitHub Pages actualizará el catálogo de la biblioteca.
+No subas notas privadas ni archivos personales: los PDF de este repositorio serán públicos.

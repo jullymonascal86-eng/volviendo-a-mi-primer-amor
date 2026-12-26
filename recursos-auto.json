@@ -1,0 +1,25 @@
+---
+layout: null
+---
+{%- assign files = site.static_files | sort: "path" -%}
+{"estudios":[
+{%- assign comma = "" -%}
+{%- for file in files -%}
+  {%- assign extension = file.extname | downcase -%}
+  {%- assign prefix = file.path | slice: 0, 10 -%}
+  {%- if extension == ".pdf" and prefix == "/estudios/" -%}
+    {{ comma }}{"titulo":{{ file.basename | replace: "_", " " | replace: "-", " " | jsonify }},"archivo":{{ file.path | remove_first: "/" | jsonify }}}
+    {%- assign comma = "," -%}
+  {%- endif -%}
+{%- endfor -%}
+],"ninos":[
+{%- assign comma = "" -%}
+{%- for file in files -%}
+  {%- assign extension = file.extname | downcase -%}
+  {%- assign prefix = file.path | slice: 0, 7 -%}
+  {%- if extension == ".pdf" and prefix == "/ninos/" -%}
+    {{ comma }}{"titulo":{{ file.basename | replace: "_", " " | replace: "-", " " | jsonify }},"archivo":{{ file.path | remove_first: "/" | jsonify }}}
+    {%- assign comma = "," -%}
+  {%- endif -%}
+{%- endfor -%}
+]}

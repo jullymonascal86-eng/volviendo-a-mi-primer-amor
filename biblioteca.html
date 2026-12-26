@@ -122,6 +122,14 @@ function renderResources(id,entries){
   links.append(open,download);card.append(links);target.append(card);
  }
 }
-fetch('./recursos.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Catálogo no disponible');return r.json()}).then(c=>{renderResources('adult-resources',c.estudios);renderResources('kids-resources',c.ninos)}).catch(()=>{});
+const fetchCatalog=path=>fetch(path,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Catálogo no disponible');return r.json()}).catch(()=>({}));
+function mergeResources(manual,generated){
+ const entries=[...(Array.isArray(manual)?manual:[]),...(Array.isArray(generated)?generated:[])],seen=new Set();
+ return entries.filter(e=>{try{if(!e||typeof e.archivo!=='string')return false;const id=new URL(e.archivo,location.href).href;if(seen.has(id))return false;seen.add(id);return true}catch{return false}});
+}
+Promise.all([fetchCatalog('./recursos.json'),fetchCatalog('./recursos-auto.json')]).then(([manual,generated])=>{
+ renderResources('adult-resources',mergeResources(manual.estudios,generated.estudios));
+ renderResources('kids-resources',mergeResources(manual.ninos,generated.ninos));
+});
 </script>
 </body></html>
