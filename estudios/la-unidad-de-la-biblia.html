@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8e5ea">
+<meta name="description" content="Mapa mental interactivo de los 66 libros de la Biblia, organizado por categorías, con autores, capítulos y curiosidades.">
+<title>La unidad de la Biblia · Jully Monascal</title>
+<style>
+:root{color-scheme:light;--background:#fff2f6;--foreground:#493742;--primary:#782b48;--primary-foreground:#fff;--border:#d9bccb;--secondary:#f8e5ea;--secondary-foreground:#493742;--card:#fffaf7;--card-foreground:#493742}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff2f6;color:var(--foreground);font:16px/1.55 'DM Sans',system-ui,sans-serif}.study-shell{width:min(100%,960px);padding:18px 16px 32px;margin:0 auto}.study-nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-bottom:13px}.study-nav a,.study-nav button{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font:500 14px/1.35 system-ui,sans-serif;color:#782b48;background:#fffaf7;border:1px solid #d9bccb;border-radius:12px;padding:9px 14px;cursor:pointer}.study-nav a:focus-visible,.study-nav button:focus-visible,.btn:focus-visible{outline:3px solid #bd806d;outline-offset:3px}h1{font-size:clamp(31px,5vw,54px);line-height:1.22}h2{font-size:clamp(24px,3.2vw,32px);line-height:1.28}h3{font-size:clamp(20px,2.5vw,25px);line-height:1.3}.btn{min-height:44px;font:500 14px/1.3 'DM Sans',system-ui,sans-serif;border:1px solid var(--border);border-radius:10px;padding:8px 13px;background:var(--secondary);color:var(--secondary-foreground);cursor:pointer;transition:background .15s ease}.btn.viz-tile{min-width:0;max-width:100%;overflow-wrap:anywhere}.text-small{font-size:13px;line-height:1.45}.card{padding:15px;border-radius:15px;background:var(--card);color:var(--card-foreground);border:1px solid var(--border)}.study-credit{text-align:center;font-size:14px;padding-top:18px;color:#782b48}@media(max-width:380px){.study-shell{padding:10px 8px 24px}.btn{padding:8px 10px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}@media print{body{background:#fff}.study-nav{display:none}.study-shell{width:100%;padding:0}#biblia-pastel{background:white!important;padding:0}.bp-fact,.bp-step,.bp-meta{break-inside:avoid}.study-credit{color:#782b48}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main class="study-shell">
+<nav class="study-nav" aria-label="Navegación del estudio"><a href="../biblioteca.html#estudios">← Volver a mi biblioteca</a><button type="button" onclick="window.print()">Imprimir vista actual</button></nav>
+<div id="biblia-pastel">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Sans:wght@400;500&display=swap');
+#biblia-pastel{--wine:light-dark(#782b48,#f0b5c8);--ink:light-dark(#493742,#f2dfe8);--rose:light-dark(#f8e5ea,#492c3a);--book-rose:light-dark(#f3c7d4,#5b3140);--lilac:light-dark(#efe7f8,#3c304b);--book-lilac:light-dark(#ddcdf6,#4b3a62);--cream:light-dark(#fff4dc,#473d2c);--book-gold:light-dark(#f6e1ac,#544521);--sage:light-dark(#e4f0df,#293f34);--book-sage:light-dark(#cee6bd,#344e2d);--peach:light-dark(#fae8dd,#49352e);--book-peach:light-dark(#f7d0b9,#603f32);--sky:light-dark(#d6e8f9,#293f50);--mint:light-dark(#cfeadf,#294c40);--aqua:light-dark(#cdebf0,#28505a);--orchid:light-dark(#edcfe8,#4e314b);--mauve:light-dark(#e7c7d5,#593448);--soft:light-dark(#fffaf7,#2e222b);--line:light-dark(#d9bccb,#775663);--background:var(--soft);--foreground:var(--ink);--card:var(--soft);--card-foreground:var(--ink);--border:var(--line);--primary:light-dark(#782b48,#eab1c4);--primary-foreground:light-dark(#fff9f7,#3d192a);--muted:var(--rose);--muted-foreground:var(--ink);--accent:var(--lilac);--accent-foreground:var(--ink);--secondary:var(--rose);--secondary-foreground:var(--ink);font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);display:grid;gap:18px;background:linear-gradient(150deg,var(--rose),var(--soft) 35%,var(--lilac) 75%,var(--rose));padding:12px;border-radius:18px}
+#biblia-pastel *{box-sizing:border-box;min-width:0}#biblia-pastel h1,#biblia-pastel h2,#biblia-pastel h3,#biblia-pastel p{margin:0}
+#biblia-pastel h1,#biblia-pastel h2,#biblia-pastel h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;color:var(--wine);letter-spacing:.005em}
+#biblia-pastel h1{font-style:italic}
+#biblia-pastel .bp-hero{background:linear-gradient(135deg,var(--rose),var(--cream) 52%,var(--lilac));text-align:center;padding:24px 14px 20px;display:grid;gap:6px;justify-items:center;border-radius:24px 24px 6px 6px}
+#biblia-pastel .bp-em{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--tone,var(--rose));font-size:27px;flex:none}
+#biblia-pastel .bp-hero .bp-em{width:90px;height:90px;font-size:49px;background:var(--soft);margin-bottom:4px}
+#biblia-pastel .bp-themes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;text-align:center;position:relative}
+#biblia-pastel .bp-themes:before{content:"";position:absolute;top:0;left:10%;right:10%;border-top:1px solid var(--line)}
+#biblia-pastel .bp-theme{display:grid;align-content:start;justify-items:center;gap:6px;padding:12px 4px 8px;position:relative}
+#biblia-pastel .bp-theme:before{content:"";position:absolute;top:0;height:12px;border-left:1px solid var(--line);left:50%}
+#biblia-pastel .bp-theme strong{font-weight:500;color:var(--wine);text-wrap:balance}
+#biblia-pastel .bp-section{display:grid;gap:12px}
+#biblia-pastel .bp-heading{padding:6px 0;border-bottom:1px solid var(--line)}
+#biblia-pastel .bp-who{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#biblia-pastel .bp-who>div:last-child{flex:1 1 200px;display:grid;gap:5px}
+#biblia-pastel .bp-verse{margin:0;padding:14px 16px;border-inline-start:4px solid var(--wine);background:var(--rose);display:grid;gap:8px;font-family:'Cormorant Garamond',Georgia,serif}
+#biblia-pastel .bp-verse strong{font-family:'DM Sans',system-ui,sans-serif;font-weight:500;color:var(--wine)}
+#biblia-pastel .bp-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+#biblia-pastel .bp-mode{display:grid;align-content:start;gap:6px}
+#biblia-pastel .bp-tree{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#biblia-pastel .bp-testament{display:grid;align-content:start;gap:9px}
+#biblia-pastel .bp-test-head{background:var(--tone);padding:10px 8px;display:flex;align-items:center;gap:8px}
+#biblia-pastel .bp-test-head .bp-em{background:var(--soft)}
+#biblia-pastel .bp-group{display:grid;gap:6px;padding-left:8px;border-left:3px solid var(--tone)}
+#biblia-pastel .bp-group>button{text-align:left;white-space:normal}
+#biblia-pastel .bp-books{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:7px}
+#biblia-pastel .bp-books[hidden]{display:none}
+#biblia-pastel .bp-books button{white-space:normal}
+#biblia-pastel .bp-group>button,#biblia-pastel .bp-books button{background:var(--tone);color:var(--ink);border-color:color-mix(in srgb,var(--wine) 20%,var(--tone));}
+#biblia-pastel .bp-books button[aria-pressed="true"],#biblia-pastel .bp-group>button[aria-expanded="true"]{background:var(--primary);color:var(--primary-foreground);border-color:var(--primary);}
+#biblia-pastel .bp-group>button:not([aria-expanded="true"]):hover,#biblia-pastel .bp-books button:not([aria-pressed="true"]):hover{background:color-mix(in srgb,var(--tone) 83%,var(--wine));color:var(--ink);}
+#biblia-pastel .bp-aux{display:flex;gap:6px;flex-wrap:wrap}
+#biblia-pastel .bp-detail{display:grid;gap:13px}
+#biblia-pastel .bp-detail-head{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:9px}
+#biblia-pastel .bp-detail-head>div:last-child{display:grid;gap:4px}
+#biblia-pastel .bp-meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+#biblia-pastel .bp-meta{display:grid;align-content:start;gap:5px;padding-top:7px;border-top:3px solid var(--tone)}
+#biblia-pastel .bp-author{display:flex;align-items:center;gap:7px}
+#biblia-pastel .bp-note{color:var(--muted-foreground)}
+#biblia-pastel .bp-timeline{display:grid;gap:10px}
+#biblia-pastel .bp-step{display:grid;grid-template-columns:52px 1fr;gap:10px;align-items:center}
+#biblia-pastel .bp-step>div:last-child{display:grid;gap:4px}
+#biblia-pastel .bp-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#biblia-pastel .bp-fact{display:grid;grid-template-columns:52px 1fr;gap:9px;align-items:start;border-top:3px solid var(--tone);padding-top:8px}
+#biblia-pastel .bp-fact>div:last-child{display:grid;gap:5px}
+#biblia-pastel .bp-canon{display:grid;gap:9px}
+#biblia-pastel .bp-bar{height:18px;display:flex;overflow:hidden;border-radius:10px;background:var(--muted)}
+#biblia-pastel .bp-bar span{display:block;height:100%}
+@media(max-width:515px){#biblia-pastel .bp-themes{grid-template-columns:repeat(2,minmax(0,1fr))}#biblia-pastel .bp-themes:before,#biblia-pastel .bp-theme:before{display:none}#biblia-pastel .bp-theme:last-child{grid-column:1/-1}#biblia-pastel .bp-tree,#biblia-pastel .bp-facts,#biblia-pastel .bp-modes{grid-template-columns:1fr}#biblia-pastel .bp-mode{grid-template-columns:52px 1fr}#biblia-pastel .bp-mode .bp-em{grid-row:span 2}}
+@media(max-width:360px){#biblia-pastel .bp-meta-grid{grid-template-columns:1fr}}
+</style>
+<header class="bp-hero">
+<div class="bp-em" aria-hidden="true">📖</div><h1>La unidad de la Biblia</h1><p>66 libros · 1.189 capítulos · 2 testamentos</p>
+</header>
+<div class="bp-themes" aria-label="La unidad de la Biblia">
+<div class="bp-theme" style="--tone:var(--cream)"><div class="bp-em" aria-hidden="true">👑</div><span class="text-small">Tema</span><strong>El Reino de Dios</strong></div>
+<div class="bp-theme" style="--tone:var(--sage)"><div class="bp-em" aria-hidden="true">✝️</div><span class="text-small">Personaje central</span><strong>Jesucristo</strong></div>
+<div class="bp-theme" style="--tone:var(--rose)"><div class="bp-em" aria-hidden="true">❤️</div><span class="text-small">Mensaje</span><strong>Perdón de pecados</strong></div>
+<div class="bp-theme" style="--tone:var(--sky)"><div class="bp-em" aria-hidden="true">🕊️</div><span class="text-small">Plan de acción</span><strong>La salvación por medio de la fe</strong></div>
+<div class="bp-theme" style="--tone:var(--lilac)"><div class="bp-em" aria-hidden="true">🙏</div><span class="text-small">Llamado</span><strong>Arrepentimiento</strong></div>
+</div>
+<section class="bp-section">
+<h2 class="bp-heading">¿Quiénes escribieron la Biblia?</h2>
+<div class="bp-who"><div class="bp-em" style="--tone:var(--lilac)" aria-hidden="true">🕊️</div><div><h3>Autor divino: Dios, por medio del Espíritu Santo</h3><p>Escritores humanos: aproximadamente 40 (recuento tradicional).</p></div></div>
+<blockquote class="bp-verse"><p>“Toda la Escritura es inspirada por Dios, y útil para enseñar, para redargüir, para corregir, para instruir en justicia,”</p><strong>2 Timoteo 3:16 · RVR1960</strong></blockquote>
+</section>
+<section class="bp-section">
+<h2 class="bp-heading">¿Cómo fue escrita?</h2>
+<div class="bp-modes">
+<div class="bp-mode" style="--tone:var(--lilac)"><div class="bp-em" aria-hidden="true">✨</div><h3>Por inspiración</h3><p>Dios guio a los escritores mediante el Espíritu Santo. 2 Pedro 1:21.</p></div>
+<div class="bp-mode" style="--tone:var(--sky)"><div class="bp-em" aria-hidden="true">🔎</div><h3>Por investigación</h3><p>Lucas investigó y ordenó los acontecimientos. Lucas 1:1–4.</p></div>
+<div class="bp-mode" style="--tone:var(--sage)"><div class="bp-em" aria-hidden="true">👁️</div><h3>Por lo que vivieron</h3><p>Los testigos relataron lo que vieron y oyeron. 1 Juan 1:1–3.</p></div>
+</div>
+</section>
+<section class="bp-section">
+<h2 class="bp-heading">🌿 Explora los 66 libros</h2><p class="bp-note">Selecciona una categoría y después un libro.</p>
+<div class="bp-tree" id="bp-tree"></div>
+<div class="bp-aux" id="bp-aux"><button type="button" class="btn" data-view="historia">🏺 Origen e historia</button><button type="button" class="btn" data-view="idiomas">📜 Idiomas y materiales</button><button type="button" class="btn" data-view="canon">📚 ¿66 o 73 libros?</button><button type="button" class="btn" data-jump="curiosidades">💡 Curiosidades</button></div>
+<div class="card bp-detail" id="bp-detail" aria-live="polite"></div>
+</section>
+<section class="bp-section" id="bp-bottom"><h2 class="bp-heading">💡 Curiosidades de la Biblia</h2><div class="bp-facts" id="bp-facts"></div><p class="text-small bp-note">Recuento de versículos y palabras: Reina-Valera 1909, edición normalizada de Iglesia Nazaret. Las cifras dependen de la versión y del método de conteo. Personajes: catálogo BibleAsk; mujeres: estimación de nombres y catálogo Women in Scripture.</p></section>
+<script>
+(()=>{
+const root=document.getElementById('biblia-pastel');
+const data=`Génesis|50|Moisés (atribución tradicional)|Israel|Trad. siglo XV–XIII a. C.; composición debatida|🌍|Dios crea el mundo, la humanidad cae y Dios llama a Abraham para establecer su pacto.|1-3~🌍~Creación y caída;4-5~👨‍👩‍👧~Caín, Abel y primeras generaciones;6-9~🌈~Noé, diluvio y pacto;10-11~🏗️~Naciones y torre de Babel;12-25~⭐~Abraham y la promesa;26-36~🐑~Isaac, Jacob y sus familias;37-50~🌾~José en Egipto
+Éxodo|40|Moisés (atribución tradicional)|Israel|Trad. siglo XV–XIII a. C.; composición debatida|🔥|Dios libera a Israel de Egipto y establece su pacto en Sinaí.|1-6~🧺~Moisés y su llamado;7-15~🌊~Plagas, Pascua y salida de Egipto;16-18~🍞~Provisión en el desierto;19-24~⛰️~Pacto y mandamientos;25-40~⛺~Tabernáculo y sacerdocio
+Levítico|27|Moisés (atribución tradicional)|Israel y sus sacerdotes|Trad. siglo XV–XIII a. C.; composición debatida|🕯️|Enseña cómo un pueblo santo se acerca a Dios.|1-7~🔥~Sacrificios y ofrendas;8-10~🕊️~Consagración sacerdotal;11-16~💧~Pureza y expiación;17-27~📜~Leyes de santidad y fiestas
+Números|36|Moisés (atribución tradicional)|Israel|Trad. siglo XV–XIII a. C.; composición debatida|🏜️|Israel peregrina por el desierto hacia la tierra prometida.|1-10~⛺~Censo y organización del pueblo;11-20~🏜️~Rebeliones y peregrinación;21-25~🐍~Viaje a Moab y Balaam;26-36~🗺️~Nueva generación y preparación para Canaán
+Deuteronomio|34|Moisés (atribución tradicional)|Nueva generación de Israel|Trad. siglo XV–XIII a. C.; redacción debatida|📜|Moisés recuerda la ley y llama a amar y obedecer a Dios.|1-4~🗺️~Repaso de la historia;5-11~❤️~Mandamientos y amor a Dios;12-26~⚖️~Instrucciones para vivir en la tierra;27-30~🤝~Renovación del pacto;31-34~⛰️~Despedida y muerte de Moisés
+Josué|24|Anónimo; atribuido tradicionalmente a Josué|Israel|Siglos VII–VI a. C. (redacción posible)|🏰|Israel entra en Canaán y recibe su heredad.|1-5~🌊~Entrada en la tierra;6-12~🏰~Jericó y campañas;13-21~🗺️~Distribución de la tierra;22-24~🤝~Unidad y renovación del pacto
+Jueces|21|Anónimo; atribuido tradicionalmente a Samuel|Israel|Siglos VII–VI a. C. (estimación)|⚖️|Los ciclos de rebelión y liberación muestran la necesidad de fidelidad a Dios.|1-3~🔄~Desobediencia y primeros jueces;4-8~🌴~Débora y Gedeón;9-16~💪~Otros jueces y Sansón;17-21~🕯️~Desorden religioso y social
+Rut|4|Anónimo; tradición atribuye a Samuel|Israel|Fecha debatida: época monárquica a persa|🌾|La fidelidad de Rut y la redención de Booz muestran la providencia de Dios.|1~🧳~Rut acompaña a Noemí;2~🌾~Rut conoce a Booz;3~🤝~Petición de protección familiar;4~👶~Redención y nacimiento de Obed
+1 Samuel|31|Anónimo; tradiciones de Samuel, Natán y Gad|Israel|Siglos VII–VI a. C. (redacción posible)|👑|De Samuel a Saúl y al surgimiento de David.|1-7~🙏~Samuel, profeta y juez;8-15~👑~Saúl, primer rey;16-20~🪨~David ungido y Goliat;21-31~🏕️~Persecución de David y muerte de Saúl
+2 Samuel|24|Anónimo; tradiciones de Natán y Gad|Israel|Siglos VII–VI a. C. (redacción posible)|🎵|Reinado de David, pacto con Dios y consecuencias del pecado.|1-10~👑~David reina y recibe promesa;11-20~💔~Pecado, arrepentimiento y conflictos familiares;21-24~🎵~Últimos relatos y cántico de David
+1 Reyes|22|Anónimo; atribuido tradicionalmente a Jeremías|Israel y Judá|Siglo VI a. C. (redacción posible)|🏛️|De Salomón a la división del reino y el ministerio de Elías.|1-11~🏛️~Salomón y el templo;12-16~💔~Reino dividido;17-22~🔥~Elías y confrontación con la idolatría
+2 Reyes|25|Anónimo; atribuido tradicionalmente a Jeremías|Israel y Judá|Siglo VI a. C. (redacción posible)|🏺|La infidelidad de los reinos conduce al exilio.|1-8~🕊️~Eliseo y sus milagros;9-17~🏚️~Reyes y caída de Israel;18-23~📜~Ezequías y reformas de Josías;24-25~🧳~Caída de Jerusalén y exilio
+1 Crónicas|29|Anónimo, el Cronista; tradición atribuye a Esdras|Comunidad de Judá tras el exilio|Siglos V–IV a. C.|🎶|Historia de David y preparativos para el templo.|1-9~🌳~Genealogías de Israel;10-16~👑~David y el arca;17-29~🏛️~Pacto y preparación del templo
+2 Crónicas|36|Anónimo, el Cronista; tradición atribuye a Esdras|Comunidad de Judá tras el exilio|Siglos V–IV a. C.|🏛️|Historia del templo y reyes de Judá hasta el retorno.|1-9~🏛️~Salomón y dedicación del templo;10-28~👑~Reyes de Judá;29-35~📜~Reformas de Ezequías y Josías;36~🧳~Exilio y decreto de Ciro
+Esdras|10|Anónimo; tradiciones y memorias de Esdras|Judíos retornados del exilio|Siglos V–IV a. C.|📜|Regreso, reconstrucción del templo y restauración de la enseñanza de la ley.|1-6~🏛️~Retorno y reconstrucción del templo;7-10~📖~Esdras enseña la ley y promueve reformas
+Nehemías|13|Anónimo; memorias de Nehemías|Judíos retornados del exilio|Siglos V–IV a. C.|🧱|Nehemías reconstruye las murallas y renueva el compromiso con Dios.|1-7~🧱~Oración y reconstrucción de Jerusalén;8-10~📖~Lectura de la ley y pacto;11-13~🏙️~Repoblación y reformas
+Ester|10|Anónimo|Comunidad judía|Siglos IV–III a. C. (estimación)|👑|Ester arriesga su vida para salvar a su pueblo.|1-2~👑~Ester llega a ser reina;3-4~⚠️~Amenaza contra los judíos;5-8~🤝~Ester intercede;9-10~🎉~Liberación y fiesta de Purim
+Job|42|Anónimo|Lectores de sabiduría de Israel|Fecha debatida; siglos VII–V a. C. posibles|🌪️|Explora el sufrimiento, la justicia y la sabiduría de Dios.|1-2~💔~Pruebas de Job;3-31~💬~Debate con sus amigos;32-37~🗣️~Discurso de Eliú;38-42~🌪️~Dios responde y restaura a Job
+Salmos|150|David y otros autores (Asaf, hijos de Coré, entre otros)|Israel y comunidad de adoración|Diversas épocas; colección final posterior al exilio|🎵|Oraciones, alabanzas, lamentos y cantos de esperanza.|1-41~🎶~Primer libro: alabanza y clamor;42-72~💧~Segundo libro: confianza y anhelo;73-89~🙏~Tercer libro: fidelidad y crisis;90-106~👑~Cuarto libro: reinado de Dios;107-150~✨~Quinto libro: gratitud y alabanza
+Proverbios|31|Salomón, Agur, Lemuel y otros sabios|Israel; quienes aprenden sabiduría|Desde siglo X a. C.; colección posterior|💡|Sabiduría práctica fundada en el temor del Señor.|1-9~🧭~Llamado de la sabiduría;10-22~💬~Proverbios de Salomón y dichos de sabios;23-29~⚖️~Consejos de conducta y justicia;30-31~🌷~Agur, Lemuel y mujer virtuosa
+Eclesiastés|12|Qohelet o Predicador; vinculado tradicionalmente a Salomón|Lectores de sabiduría|Trad. siglo X a. C.; fecha literaria debatida, posible siglo III|⌛|Reflexiona sobre la fugacidad de la vida y el temor de Dios.|1-3~⌛~Vanidad, sabiduría y tiempos;4-6~🤲~Trabajo, riquezas y relaciones;7-10~💡~Sabiduría ante la incertidumbre;11-12~🌅~Recuerda a tu Creador
+Cantares|8|Vinculado tradicionalmente a Salomón; autoría debatida|Israel; lectores de poesía|Fecha debatida: monárquica a pos-exílica|🌹|Poesía que celebra el amor y compromiso entre los amantes.|1-2~🌷~Amor y deseo de encuentro;3-5~💍~Búsqueda, boda y unión;6-8~❤️~Amor firme y exclusivo
+Isaías|66|Isaías y tradiciones proféticas vinculadas a él|Judá, Jerusalén y pueblo exiliado|Siglo VIII a. C.; composición final posterior debatida|🕊️|Juicio, consuelo, Siervo del Señor y restauración.|1-12~⚖️~Juicio y esperanza mesiánica;13-27~🌍~Oráculos sobre las naciones;28-39~🏰~Crisis de Judá y confianza;40-55~🕊️~Consuelo y Siervo del Señor;56-66~🌅~Restauración y nueva creación
+Jeremías|52|Jeremías; Baruc como escriba|Judá y Jerusalén antes y durante el exilio|Desde 627 a. C.; edición posterior|💧|Llama al arrepentimiento y anuncia juicio y un nuevo pacto.|1-25~📣~Llamado y advertencias;26-29~📜~Conflictos y carta a exiliados;30-33~🤝~Restauración y nuevo pacto;34-45~🏚️~Caída de Jerusalén y relatos;46-52~🌍~Naciones y desenlace del reino
+Lamentaciones|5|Anónimo; atribuido tradicionalmente a Jeremías|Judá tras la destrucción de Jerusalén|Después de 586 a. C.|😢|Lamento por Jerusalén con esperanza en la misericordia de Dios.|1-2~🏚️~Dolor y juicio de Jerusalén;3~🌅~Esperanza en la fidelidad de Dios;4-5~🙏~Sufrimiento y oración de restauración
+Ezequiel|48|Ezequiel|Exiliados de Judá en Babilonia|593–571 a. C. (ministerio)|🌬️|Gloria de Dios, responsabilidad personal y restauración.|1-24~📣~Visión, llamado y juicio;25-32~🌍~Oráculos contra naciones;33-39~🦴~Esperanza, nuevo corazón y huesos secos;40-48~🏛️~Visión del templo y tierra restaurada
+Daniel|12|Daniel (atribución tradicional)|Judíos bajo dominio extranjero|Trad. siglo VI a. C.; datación final debatida, siglo II|🦁|Fidelidad en el exilio y soberanía de Dios sobre los reinos.|1-6~🦁~Daniel y sus compañeros en Babilonia;7-12~👑~Visiones de reinos, juicio y esperanza
+Oseas|14|Oseas|Reino del norte, Israel|c. 750–725 a. C.|💔|Amor fiel de Dios frente a infidelidad de Israel.|1-3~💍~Matrimonio como señal profética;4-10~⚖️~Infidelidad y advertencia;11-14~❤️~Amor de Dios y llamado a volver
+Joel|3|Joel|Judá y Jerusalén|Fecha debatida; posible época persa|🦗|Arrepentimiento, día del Señor y derramamiento del Espíritu.|1~🦗~Plaga y lamento;2~🕊️~Arrepentimiento y promesa del Espíritu;3~⚖️~Juicio y restauración
+Amós|9|Amós|Reino del norte, Israel|c. 760–750 a. C.|🐑|Denuncia la injusticia y llama a una adoración coherente.|1-2~🌍~Juicio a las naciones;3-6~⚖️~Injusticia y advertencias a Israel;7-9~🌳~Visiones y promesa de restauración
+Abdías|1|Abdías|Judá; profecía sobre Edom|Después de 586 a. C. (posible)|⛰️|Condena el orgullo de Edom y anuncia el reino del Señor.|1~⛰️~Juicio contra Edom y liberación de Sion
+Jonás|4|Anónimo; relata la historia del profeta Jonás|Israel y comunidad judía|Relato situado en siglo VIII a. C.; composición debatida|🐋|Dios muestra misericordia incluso a los enemigos de Jonás.|1~⛵~Huida y tormenta;2~🐋~Oración desde el gran pez;3~🏙️~Nínive se arrepiente;4~🌱~Lección de misericordia
+Miqueas|7|Miqueas|Samaria y Jerusalén|c. 735–700 a. C.|⚖️|Denuncia injusticia y anuncia esperanza para el remanente.|1-3~⚖️~Juicio y líderes corruptos;4-5~⭐~Paz futura y gobernante de Belén;6-7~❤️~Justicia, misericordia y esperanza
+Nahúm|3|Nahúm|Judá; profecía sobre Nínive|Entre 663 y 612 a. C.|🏰|Caída de Nínive y justicia de Dios.|1~⚖️~Justicia y refugio en Dios;2-3~🏚️~Caída de Nínive
+Habacuc|3|Habacuc|Judá|c. 612–590 a. C.|🙏|Dialoga con Dios sobre la injusticia y aprende a confiar por la fe.|1-2~💬~Preguntas y respuesta divina;3~🎶~Oración de confianza
+Sofonías|3|Sofonías|Judá y Jerusalén|c. 640–609 a. C.|🌅|Día del Señor, juicio y esperanza para un pueblo humilde.|1~⚠️~Día del Señor;2~🌍~Buscar a Dios y juicio a naciones;3~🎉~Purificación y gozo de restauración
+Hageo|2|Hageo|Judíos retornados del exilio|520 a. C.|🧱|Anima a reconstruir el templo y poner a Dios primero.|1~🧱~Llamado a reconstruir;2~🏛️~Promesa de gloria y bendición
+Zacarías|14|Zacarías; composición posterior debatida|Comunidad judía tras el exilio|Desde 520 a. C.; secciones posteriores debatidas|🌿|Visiones de restauración y esperanza del Rey que viene.|1-6~👁️~Visiones y restauración;7-8~❤️~Justicia y promesas;9-14~👑~Rey venidero y día del Señor
+Malaquías|4|Malaquías (nombre o título profético)|Judá tras el exilio|c. 450–430 a. C. (estimación)|📣|Llama a la fidelidad y anuncia al mensajero que preparará el camino.|1-2~🤝~Honra a Dios y fidelidad al pacto;3-4~🌅~Mensajero, purificación y día del Señor
+Mateo|28|Mateo (atribución tradicional)|Cristianos, especialmente de trasfondo judío|c. 70–90 d. C. (estimación)|👑|Jesús como Mesías y Rey, cumplimiento de las Escrituras.|1-4~⭐~Nacimiento y preparación;5-7~⛰️~Sermón del monte;8-13~🌱~Milagros y parábolas;14-20~🕊️~Discípulos y enseñanzas;21-25~🏛️~Jerusalén y discursos;26-28~✝️~Muerte, resurrección y gran comisión
+Marcos|16|Juan Marcos (atribución tradicional)|Cristianos, posiblemente en Roma|c. 65–75 d. C.|🕊️|Jesús sirve, anuncia el Reino y entrega su vida.|1-8~🌊~Ministerio, milagros y confesión de Pedro;9-13~🛤️~Camino a Jerusalén y enseñanzas;14-16~✝️~Pasión, muerte y resurrección
+Lucas|24|Lucas (atribución tradicional)|Teófilo y lectores cristianos|c. 60–90 d. C. (debatido)|🤲|Jesús como Salvador y su misericordia.|1-2~⭐~Anuncios y nacimiento;3-9~🌊~Preparación y ministerio en Galilea;10-19~❤️~Viaje a Jerusalén y parábolas;20-24~✝️~Enseñanzas, muerte y resurrección
+Juan|21|Juan, vinculado al discípulo amado (atribución tradicional)|Lectores llamados a creer en Jesús|c. 90–110 d. C. (estimación)|💡|Jesús es el Hijo de Dios; creer en él conduce a la vida eterna.|1-4~💡~El Verbo y primeras señales;5-12~🍞~Señales y declaraciones;13-17~🤲~Cena, discursos y oración;18-21~✝️~Pasión, resurrección y discípulos
+Hechos|28|Lucas (atribución tradicional)|Teófilo y lectores cristianos|c. 60–90 d. C. (debatido)|🔥|El Espíritu Santo impulsa la expansión del evangelio desde Jerusalén hasta Roma.|1-7~🔥~Ascensión, Pentecostés y primera iglesia;8-12~🌍~Expansión y conversión de Saulo;13-21~⛵~Viajes de Pablo;22-28~⚖️~Defensas y llegada a Roma
+Romanos|16|Pablo|Iglesias de Roma|c. 56–58 d. C.|✉️|Evangelio, justificación por la fe y nueva vida.|1-4~⚖️~Pecado y justificación;5-8~🕊️~Gracia y vida en el Espíritu;9-11~🌳~Israel y plan de Dios;12-16~🤝~Vida cristiana y unidad
+1 Corintios|16|Pablo|Iglesia de Corinto|c. 53–55 d. C.|❤️|Corrige divisiones y enseña santidad, amor y resurrección.|1-4~🤝~Divisiones y sabiduría de Dios;5-10~⚖️~Santidad y libertad cristiana;11-14~❤️~Adoración, dones y amor;15-16~🌅~Resurrección y exhortaciones
+2 Corintios|13|Pablo|Iglesia de Corinto y Acaya|c. 55–56 d. C.|🤲|Ministerio apostólico, reconciliación y generosidad.|1-7~🤲~Consuelo y reconciliación;8-9~🎁~Generosidad;10-13~🕊️~Defensa del apostolado
+Gálatas|6|Pablo|Iglesias de Galacia|c. 48–56 d. C.|🕊️|Libertad y justificación por la fe en Cristo.|1-2~✉️~Evangelio y autoridad apostólica;3-4~🤝~Fe, promesa y adopción;5-6~🌱~Libertad y fruto del Espíritu
+Efesios|6|Pablo (atribución tradicional; debatida)|Cristianos de Éfeso y alrededores|c. 60–62 d. C. tradicional; posible fecha posterior|🛡️|Cristo une a su pueblo en un cuerpo y lo llama a una nueva vida.|1-3~🤝~Gracia, unidad e identidad en Cristo;4-6~🛡️~Vida nueva y armadura de Dios
+Filipenses|4|Pablo|Iglesia de Filipos|c. 54–62 d. C.|😊|Gozo, humildad y esperanza en Cristo.|1~⛓️~Evangelio en prisión;2~🤲~Humildad de Cristo;3~🏃~Proseguir a la meta;4~😊~Gozo, paz y gratitud
+Colosenses|4|Pablo (atribución tradicional; debatida)|Iglesia de Colosas|c. 57–62 d. C. tradicional; posible fecha posterior|👑|Supremacía de Cristo y vida renovada.|1-2~👑~Supremacía y plenitud de Cristo;3-4~🌱~Nueva vida y relaciones
+1 Tesalonicenses|5|Pablo, con Silvano y Timoteo|Iglesia de Tesalónica|c. 50–51 d. C.|🌅|Perseverar en la fe y esperar la venida del Señor.|1-3~❤️~Fe, amor y ministerio;4-5~🌅~Santidad, esperanza y venida de Cristo
+2 Tesalonicenses|3|Pablo (atribución tradicional; debatida), Silvano y Timoteo|Iglesia de Tesalónica|c. 51–52 d. C. tradicional; posible fecha posterior|⏳|Esperanza futura y perseverancia responsable.|1~🙏~Perseverancia en aflicción;2~⏳~Día del Señor;3~🤲~Trabajo y vida ordenada
+1 Timoteo|6|Pablo (atribución tradicional; debatida)|Timoteo en Éfeso|c. 62–64 d. C. tradicional; posible fecha posterior|📖|Orientaciones sobre doctrina, liderazgo y conducta en la iglesia.|1-2~📖~Doctrina, oración y adoración;3-4~🤝~Liderazgo y enseñanza;5-6~❤️~Cuidado de la comunidad y piedad
+2 Timoteo|4|Pablo (atribución tradicional; debatida)|Timoteo|c. 64–67 d. C. tradicional; posible fecha posterior|🔥|Fidelidad a Cristo y las Escrituras.|1-2~🔥~Valor, fidelidad y servicio;3-4~📖~Inspiración y predicación
+Tito|3|Pablo (atribución tradicional; debatida)|Tito, en Creta|c. 62–64 d. C. tradicional; posible fecha posterior|🤝|Organizar la iglesia y vivir de acuerdo con la gracia.|1~🤝~Liderazgo y sana doctrina;2~🌱~Vida coherente con la gracia;3~🤲~Buenas obras y misericordia
+Filemón|1|Pablo|Filemón y la iglesia de su casa|c. 54–62 d. C.|💌|Pide recibir a Onésimo como hermano amado en Cristo.|1~💌~Intercesión por Onésimo y reconciliación
+Hebreos|13|Anónimo|Cristianos familiarizados con la tradición judía|c. 60–95 d. C. (estimación)|🕊️|Jesús es superior y mediador de un mejor pacto.|1-4~👑~Superioridad del Hijo y reposo;5-10~🕊️~Sacerdocio, nuevo pacto y sacrificio;11-13~🏃~Fe, perseverancia y exhortaciones
+Santiago|5|Santiago, hermano de Jesús (atribución tradicional)|Las doce tribus en la dispersión|c. 45–62 d. C. tradicional; fecha debatida|🌱|La fe verdadera se expresa en obras, sabiduría y dominio de la lengua.|1-2~🤲~Pruebas y fe con obras;3-4~💬~Lengua, sabiduría y humildad;5~🙏~Paciencia y oración
+1 Pedro|5|Pedro (atribución tradicional; debatida)|Cristianos de Asia Menor|c. 60–65 d. C. tradicional; posible fecha posterior|🪨|Esperanza y santidad en medio del sufrimiento.|1-2~🌅~Esperanza viva y pueblo de Dios;3-4~🕊️~Conducta y sufrimiento por Cristo;5~🐑~Cuidado pastoral y firmeza
+2 Pedro|3|Pedro (atribución tradicional; debatida)|Comunidades cristianas|c. 65–68 d. C. tradicional; posible fecha posterior|💡|Crecer en Cristo y resistir falsas enseñanzas.|1~💡~Crecimiento y testimonio profético;2~⚠️~Falsos maestros;3~🌅~Día del Señor y nueva creación
+1 Juan|5|Anónimo; atribuido tradicionalmente a Juan|Comunidades cristianas|c. 85–100 d. C.|❤️|Comunión con Dios en luz, verdad, amor y fe.|1-2~💡~Andar en la luz;3-4~❤️~Amor y discernimiento;5~🕊️~Fe y certeza de vida eterna
+2 Juan|1|El Anciano; atribuido tradicionalmente a Juan|La señora elegida y sus hijos (posible comunidad)|c. 85–100 d. C.|💌|Andar en la verdad y el amor, y rechazar el engaño.|1~💌~Verdad, amor y discernimiento
+3 Juan|1|El Anciano; atribuido tradicionalmente a Juan|Gayo|c. 85–100 d. C.|🤲|Hospitalidad y apoyo a quienes sirven a la verdad.|1~🤲~Gayo, hospitalidad y conducta de Diótrefes
+Judas|1|Judas, hermano de Santiago|Cristianos llamados y amados por Dios|c. 65–90 d. C. (estimación)|🛡️|Defender la fe, evitar falsos maestros y permanecer en el amor de Dios.|1~🛡️~Defensa de la fe y exhortación a perseverar
+Apocalipsis|22|Juan de Patmos; identidad con el apóstol debatida|Siete iglesias de Asia Menor|c. 95–96 d. C. (fecha frecuente; debatida)|👑|Victoria de Cristo, juicio y esperanza de nueva creación.|1-3~🕯️~Visión de Cristo y siete iglesias;4-5~👑~Trono y Cordero;6-11~📯~Sellos y trompetas;12-18~⚖️~Conflicto y juicio de Babilonia;19-22~🌅~Victoria, juicio y nueva Jerusalén`;
+const books=data.split('\n').map(l=>{const [name,n,author,audience,date,icon,summary,outline]=l.split('|');return {name,n:+n,author,audience,date,icon,summary,steps:outline.split(';').map(s=>s.split('~'))}});
+const groups=[['Pentateuco',5,'📜','book-gold'],['Históricos',12,'🏺','sky'],['Poéticos y sapienciales',5,'🎶','book-rose'],['Profetas mayores',5,'📣','book-lilac'],['Profetas menores',12,'🕊️','book-sage'],['Evangelios',4,'✝️','mint'],['Histórico: Hechos',1,'🔥','book-peach'],['Cartas de Pablo',13,'✉️','aqua'],['Cartas generales',8,'💌','orchid'],['Profético: Apocalipsis',1,'👑','mauve']];
+const detail=root.querySelector('#bp-detail'),tree=root.querySelector('#bp-tree'),aux=root.querySelector('#bp-aux');
+const em=(i,t='rose')=>'<div class="bp-em" style="--tone:var(--'+t+')" aria-hidden="true">'+i+'</div>';
+const meta=(l,v,t)=>'<div class="bp-meta" style="--tone:var(--'+t+')"><span class="text-small">'+l+'</span><span>'+v+'</span></div>';
+const language=(b,i)=>i>=39?'Griego koiné':b.name==='Esdras'||b.name==='Daniel'?'Hebreo y arameo':b.name==='Jeremías'?'Hebreo; un versículo en arameo (10:11)':b.name==='Génesis'?'Hebreo; expresión aramea en 31:47':'Hebreo';
+function portrait(b){if(/^Anónimo/.test(b.author))return '📜';if(/^(Moisés)/.test(b.author))return '👨🏽‍🦳';if(/^(David|Salomón)/.test(b.author))return '👑';if(/^Pablo/.test(b.author))return '✍🏽';if(/^Pedro/.test(b.author))return '🎣';if(/^Lucas/.test(b.author))return '🔎';return '🧔🏽';}
+function clearAux(){aux.querySelectorAll('[data-view]').forEach(e=>e.setAttribute('aria-pressed','false'))}
+function selectBook(i){const b=books[i];clearAux();root.querySelectorAll('[data-book]').forEach(e=>e.setAttribute('aria-pressed',String(+e.dataset.book===i)));let t=b.group.tone;detail.innerHTML='<div class="bp-detail-head">'+em(b.icon,t)+'<div><h2>'+b.name+'</h2><p>'+b.group.name+' · '+b.n+(b.n===1?' capítulo':' capítulos')+'</p></div></div><div class="bp-meta-grid">'+meta('✍️ Escritor humano','<div class="bp-author">'+em(portrait(b),t)+'<span>'+b.author+'</span></div>',t)+meta('🗓️ Fecha aproximada',b.date,t)+meta('🗣️ Idioma original',language(b,i),t)+meta('👥 Dirigido a',b.audience,t)+'</div><p class="text-small bp-note">Figuras simbólicas, no fotografías históricas. Algunas identificaciones y fechas se basan en atribuciones tradicionales o estimaciones históricas.</p><h3>Resumen</h3><p>'+b.summary+'</p><h3>Recorrido por capítulos</h3><div class="bp-timeline">'+b.steps.map(([range,icon,title])=>'<div class="bp-step">'+em(icon,t)+'<div><span class="text-small">Cap. '+range.replace('-','–')+'</span><strong style="font-weight:500">'+title+'</strong></div></div>').join('')+'</div>'}
+let ix=0;
+for(let side=0;side<2;side++){
+ const col=document.createElement('div');col.className='bp-testament';col.innerHTML='<div class="bp-test-head" style="--tone:var(--'+(side?'sage':'rose')+')">'+em(side?'✝️':'📜')+'<div><h3>'+(side?'Nuevo':'Antiguo')+' Testamento</h3><p class="text-small">'+(side?'27 libros · 260 capítulos':'39 libros · 929 capítulos')+'</p></div></div>';
+ for(const [name,count,icon,tone] of groups.slice(side*5,side*5+5)){const start=ix,g=document.createElement('div'),btn=document.createElement('button'),region=document.createElement('div');g.className='bp-group';g.style.setProperty('--tone','var(--'+tone+')');btn.type='button';btn.className='btn';btn.textContent=icon+' '+name+' · '+count+' libro'+(count===1?'':'s');btn.setAttribute('aria-expanded',String(start===0));btn.setAttribute('aria-controls','bp-group-'+start);region.className='bp-books';region.id='bp-group-'+start;region.hidden=start!==0;
+ for(let j=0;j<count;j++){const b=books[start+j];b.group={name,tone};const tile=document.createElement('button');tile.className='btn viz-tile';tile.type='button';tile.textContent=b.icon+' '+b.name;tile.dataset.book=String(start+j);tile.setAttribute('aria-pressed','false');tile.addEventListener('click',()=>selectBook(start+j));region.appendChild(tile)}
+ btn.addEventListener('click',()=>{const open=region.hidden;root.querySelectorAll('.bp-books').forEach(r=>{r.hidden=true;r.previousElementSibling.setAttribute('aria-expanded','false')});if(open){region.hidden=false;btn.setAttribute('aria-expanded','true');selectBook(start)}});g.append(btn,region);col.appendChild(g);ix+=count}
+ tree.appendChild(col);
+}
+const facts=[
+['📚','31.102 versículos','66 libros y 1.189 capítulos en el canon protestante.','lilac'],
+['📏','Salmo 119','Capítulo más largo: 176 versículos.','sky'],
+['🌱','Salmo 117','Capítulo más corto (2 versículos) y capítulo central: el número 595 de 1.189.','sage'],
+['🎯','El centro de la Biblia: Salmo 103:1–2','Los dos versículos centrales (15.551 y 15.552): “Bendice, alma mía a Jehová; Y bendigan todas mis entrañas su santo nombre. Bendice, alma mía, a Jehová, Y no olvides ninguno de sus beneficios.” (RV1909 normalizada).','lilac'],
+['🪞','Salmos 14 y 53','Son casi iguales. Ambos comienzan “Dijo el necio en su corazón: No hay Dios”. El 14 tiene 7 versículos; el 53, 6. El 53 emplea Dios en varios pasajes donde el 14 dice Jehová, y los versículos finales difieren.','rose'],
+['🙏','1.474 veces','La palabra exacta “Señor” (también señor) aparece en 1.360 versículos. No incluye plurales, derivados ni nombres como Jehová; sí los usos para personas.','cream'],
+['👥','Más de 3.000 registros','Personajes catalogados; no hay cifra universal de personas distintas.','sky'],
+['👩🏽','Unas 170–180 mujeres con nombre','Un catálogo registra más de 815 figuras femeninas incluyendo anónimas.','rose'],
+['📝','Éxodo 20:13','“No matarás.” Dos palabras; comparte el mínimo con otros versículos de esta edición.','sage'],
+['📜','Ester 8:9','Versículo más largo por número de palabras: 80.','peach']];
+root.querySelector('#bp-facts').innerHTML=facts.map(([icon,title,desc,t])=>'<div class="bp-fact" style="--tone:var(--'+t+')">'+em(icon,t)+'<div><h3>'+title+'</h3><p>'+desc+'</p></div></div>').join('');
+const step=(icon,title,desc,t)=>'<div class="bp-step">'+em(icon,t)+'<div><h3>'+title+'</h3><p>'+desc+'</p></div></div>';
+const head=(icon,title,t)=>'<div class="bp-detail-head">'+em(icon,t)+'<h2>'+title+'</h2></div>';
+const views={
+ historia:head('🏺','Origen e historia','cream')+'<div class="bp-timeline">'+step('📖','¿Qué significa Biblia?','Del griego ta biblia, “los libros”.','sky')+step('🌍','¿Dónde fue escrita?','En regiones de Oriente Próximo y del Mediterráneo, como Israel, Babilonia y el mundo grecorromano.','sage')+step('⌛','¿Cuándo?','Durante muchos siglos. El cálculo tradicional abarca aproximadamente 1.500 años, desde la época atribuida a Moisés hasta finales del siglo I d. C.; las fechas de composición son debatidas.','cream')+step('🕊️','¿Quiénes?','Dios, por medio del Espíritu Santo; aproximadamente 40 escritores humanos según el recuento tradicional.','lilac')+'</div>',
+ idiomas:head('📜','Idiomas y materiales originales','cream')+'<h3>Idiomas</h3><div class="bp-timeline">'+step('📜','Hebreo','La mayor parte del Antiguo Testamento.','cream')+step('🏺','Arameo','Partes de Esdras y Daniel, Jeremías 10:11 y expresiones aisladas como Génesis 31:47.','sky')+step('✉️','Griego koiné','Idioma de los libros del Nuevo Testamento.','sage')+'</div><h3>Materiales de escritura</h3><div class="bp-timeline">'+step('🪨','Piedra','Tablas de la ley (Éxodo 31:18).','lilac')+step('🌿','Papiro','Hojas de una planta utilizada en manuscritos antiguos.','sage')+step('📜','Pergamino','Piel preparada; Pablo menciona pergaminos en 2 Timoteo 4:13.','cream')+'</div>',
+ canon:head('📚','¿66 o 73 libros?','lilac')+'<div class="bp-canon"><h3>Canon protestante · 66 libros</h3><div class="bp-bar" aria-label="39 del Antiguo Testamento y 27 del Nuevo"><span style="width:59.09%;background:var(--wine)"></span><span style="width:40.91%;background:var(--sage)"></span></div><p>39 AT + 27 NT</p><h3>Canon católico · 73 libros</h3><div class="bp-bar" aria-label="46 del Antiguo Testamento y 27 del Nuevo"><span style="width:63.01%;background:var(--wine)"></span><span style="width:36.99%;background:var(--sage)"></span></div><p>46 AT + 27 NT</p><p>Los siete libros deuterocanónicos son Tobías, Judit, Sabiduría, Eclesiástico (Sirácida), Baruc, 1 Macabeos y 2 Macabeos; también incluye secciones adicionales de Ester y Daniel.</p></div>'
+};
+aux.querySelectorAll('[data-view]').forEach(btn=>btn.addEventListener('click',()=>{clearAux();btn.setAttribute('aria-pressed','true');root.querySelectorAll('[data-book]').forEach(b=>b.setAttribute('aria-pressed','false'));detail.innerHTML=views[btn.dataset.view]}));
+aux.querySelector('[data-jump]').addEventListener('click',()=>root.querySelector('#bp-bottom').scrollIntoView({block:'start'}));
+selectBook(0);
+})();
+</script>
+</div>
+<footer class="study-credit">Jully Monascal · Biblioteca de estudios bíblicos</footer>
+</main>
+</body>
+</html>
