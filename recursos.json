@@ -1,4 +1,15 @@
 {
-  "estudios": [],
+  "estudios": [
+    {
+      "titulo": "Resumen del libro de Génesis",
+      "descripcion": "Infografía ilustrada con los personajes, temas y estructura de Génesis. PDF tamaño carta.",
+      "archivo": "estudios/Resumen_de_Genesis.pdf"
+    },
+    {
+      "titulo": "Los siete días de la creación",
+      "descripcion": "Lámina ilustrada de Génesis 1–2 con referencias bíblicas. PDF tamaño carta.",
+      "archivo": "estudios/Los_siete_dias_de_la_creacion.pdf"
+    }
+  ],
   "ninos": []
 }
